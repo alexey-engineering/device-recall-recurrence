@@ -1,0 +1,20 @@
+[project]
+name = "device-recall-recurrence"
+version = "1.0.0"
+description = "How often do corrected medical devices get recalled again? Recurrent-event analysis of openFDA data."
+requires-python = ">=3.14"
+license = "MIT"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]

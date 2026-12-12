@@ -1,0 +1,21 @@
+{
+  "source": "https://open.fda.gov/data/downloads/",
+  "license": "CC0-1.0",
+  "files": {
+    "recall.csv.gz": {
+      "rows": 59989,
+      "sha256": "6e0aff0b761585b882894d41e3ce0df4d4418e6b98f0c0a09e7656d8e2321c43",
+      "derived_from_sha256": "66e91a7b55730f71dfd40061baeac56ba02d8a8cfd5be58cd54bd385b9bb91be"
+    },
+    "enforcement.csv.gz": {
+      "rows": 40740,
+      "sha256": "b1c189bcf067e7b8523351a0bb4bf1e89e30d73422f0dbb145f374a70a15ea04",
+      "derived_from_sha256": "b2d789b942392bbd8f3fd1a56810e44d0a089219508e5a8bc79fe2da171f8361"
+    },
+    "classification.csv.gz": {
+      "rows": 7106,
+      "sha256": "b5817e116dbc8bb882dfe13b4bf907760748550b25f3fbdeb659e5e39a08b15a",
+      "derived_from_sha256": "b19880d85604a5cd80ab835364b677e92d20af51a8984ec57ef45daca10eb52a"
+    }
+  }
+}

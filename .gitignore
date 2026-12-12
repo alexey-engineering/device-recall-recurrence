@@ -1,0 +1,13 @@
+data/raw/
+data/interim/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env*
+*.key
+*.pem
+.DS_Store
+~$*.xlsx

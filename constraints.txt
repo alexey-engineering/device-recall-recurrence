@@ -1,0 +1,4 @@
+# Stable releases only: formulaic's "wrapt>=1.17.0rc1" lets pip pick pre-releases.
+wrapt==2.5.2
+# 3.0.0 and 4.0.0 appeared 10 days apart after a 2.5-year gap; stay on the settled release.
+python-dateutil==2.9.0.post0

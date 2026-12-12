@@ -1,0 +1,579 @@
+{
+  "cutoff": "2026-11-06",
+  "coverage": {
+    "records": 59989,
+    "events": 22825,
+    "links": 26167,
+    "chains": 11327,
+    "cohort": 18310
+  },
+  "overall": {
+    "recalls": 18310,
+    "manufacturers": 2562,
+    "recurred": 9081,
+    "y1": 0.2585,
+    "y3": 0.391,
+    "y5": 0.4487,
+    "y5_low": 0.4158,
+    "y5_high": 0.4827
+  },
+  "median_days_open": 562,
+  "overlap_share": 0.3844,
+  "sensitivity": {
+    "same_cause": {
+      "recalls": 18310,
+      "manufacturers": 2562,
+      "recurred": 5387,
+      "y1": 0.1142,
+      "y3": 0.2015,
+      "y5": 0.2459,
+      "y5_low": 0.2142,
+      "y5_high": 0.2768
+    },
+    "from_initiation": {
+      "recalls": 24892,
+      "manufacturers": 3199,
+      "recurred": 13974,
+      "y1": 0.3551,
+      "y3": 0.4908,
+      "y5": 0.5466,
+      "y5_low": 0.503,
+      "y5_high": 0.5865
+    },
+    "initiated_before_2020": {
+      "recalls": 16611,
+      "manufacturers": 2308,
+      "recurred": 8516,
+      "y1": 0.2655,
+      "y3": 0.3975,
+      "y5": 0.4548,
+      "y5_low": 0.4194,
+      "y5_high": 0.4869
+    },
+    "software_outside_radiology": {
+      "recalls": 1039,
+      "manufacturers": 341,
+      "recurred": 611,
+      "y1": 0.3411,
+      "y3": 0.4976,
+      "y5": 0.55,
+      "y5_low": 0.4918,
+      "y5_high": 0.601
+    }
+  },
+  "software_radiology_share": 0.5092,
+  "by_order": {
+    "1": {
+      "recalls": 8207,
+      "manufacturers": 2539,
+      "recurred": 2255,
+      "y1": 0.0857,
+      "y3": 0.1702,
+      "y5": 0.2195,
+      "y5_low": 0.2049,
+      "y5_high": 0.2328
+    },
+    "2": {
+      "recalls": 2724,
+      "manufacturers": 968,
+      "recurred": 1299,
+      "y1": 0.1984,
+      "y3": 0.3412,
+      "y5": 0.4089,
+      "y5_low": 0.3829,
+      "y5_high": 0.4313
+    },
+    "3-4": {
+      "recalls": 2399,
+      "manufacturers": 606,
+      "recurred": 1466,
+      "y1": 0.2761,
+      "y3": 0.4593,
+      "y5": 0.5451,
+      "y5_low": 0.5124,
+      "y5_high": 0.5759
+    },
+    "5+": {
+      "recalls": 4980,
+      "manufacturers": 337,
+      "recurred": 4061,
+      "y1": 0.5682,
+      "y3": 0.7507,
+      "y5": 0.8053,
+      "y5_low": 0.7725,
+      "y5_high": 0.8343
+    }
+  },
+  "by_cause": {
+    "Diseño": {
+      "recalls": 2781,
+      "manufacturers": 852,
+      "recurred": 1444,
+      "y1": 0.2886,
+      "y3": 0.4266,
+      "y5": 0.479,
+      "y5_low": 0.4337,
+      "y5_high": 0.5165
+    },
+    "Etiquetado y empaque": {
+      "recalls": 2481,
+      "manufacturers": 747,
+      "recurred": 1070,
+      "y1": 0.194,
+      "y3": 0.3093,
+      "y5": 0.3769,
+      "y5_low": 0.3254,
+      "y5_high": 0.4308
+    },
+    "Materiales y componentes": {
+      "recalls": 2463,
+      "manufacturers": 837,
+      "recurred": 1173,
+      "y1": 0.2367,
+      "y3": 0.3683,
+      "y5": 0.4288,
+      "y5_low": 0.3916,
+      "y5_high": 0.4667
+    },
+    "Otra o sin determinar": {
+      "recalls": 5186,
+      "manufacturers": 1306,
+      "recurred": 2445,
+      "y1": 0.2196,
+      "y3": 0.3519,
+      "y5": 0.4105,
+      "y5_low": 0.378,
+      "y5_high": 0.4385
+    },
+    "Proceso de fabricación": {
+      "recalls": 3282,
+      "manufacturers": 988,
+      "recurred": 1493,
+      "y1": 0.2264,
+      "y3": 0.3622,
+      "y5": 0.4146,
+      "y5_low": 0.3755,
+      "y5_high": 0.4542
+    },
+    "Software": {
+      "recalls": 2117,
+      "manufacturers": 438,
+      "recurred": 1456,
+      "y1": 0.4649,
+      "y3": 0.6069,
+      "y5": 0.6631,
+      "y5_low": 0.5948,
+      "y5_high": 0.7172
+    }
+  },
+  "by_specialty": {
+    "Anesthesiology": {
+      "recalls": 812,
+      "manufacturers": 235,
+      "recurred": 348,
+      "y1": 0.1684,
+      "y3": 0.3094,
+      "y5": 0.3809,
+      "y5_low": 0.312,
+      "y5_high": 0.4424
+    },
+    "Cardiovascular": {
+      "recalls": 2042,
+      "manufacturers": 341,
+      "recurred": 1141,
+      "y1": 0.2943,
+      "y3": 0.4386,
+      "y5": 0.5004,
+      "y5_low": 0.4258,
+      "y5_high": 0.553
+    },
+    "Clinical Chemistry": {
+      "recalls": 1738,
+      "manufacturers": 235,
+      "recurred": 780,
+      "y1": 0.2274,
+      "y3": 0.3392,
+      "y5": 0.3933,
+      "y5_low": 0.3175,
+      "y5_high": 0.4393
+    },
+    "Dental": {
+      "recalls": 447,
+      "manufacturers": 151,
+      "recurred": 161,
+      "y1": 0.1745,
+      "y3": 0.2738,
+      "y5": 0.3194,
+      "y5_low": 0.2047,
+      "y5_high": 0.4287
+    },
+    "Gastroenterology, Urology": {
+      "recalls": 1020,
+      "manufacturers": 238,
+      "recurred": 501,
+      "y1": 0.2405,
+      "y3": 0.3806,
+      "y5": 0.4422,
+      "y5_low": 0.3283,
+      "y5_high": 0.5504
+    },
+    "General Hospital": {
+      "recalls": 1706,
+      "manufacturers": 410,
+      "recurred": 873,
+      "y1": 0.2625,
+      "y3": 0.424,
+      "y5": 0.4705,
+      "y5_low": 0.3887,
+      "y5_high": 0.5257
+    },
+    "General, Plastic Surgery": {
+      "recalls": 1594,
+      "manufacturers": 482,
+      "recurred": 579,
+      "y1": 0.1562,
+      "y3": 0.2598,
+      "y5": 0.3078,
+      "y5_low": 0.266,
+      "y5_high": 0.3474
+    },
+    "Hematology": {
+      "recalls": 516,
+      "manufacturers": 125,
+      "recurred": 261,
+      "y1": 0.2218,
+      "y3": 0.3649,
+      "y5": 0.4349,
+      "y5_low": 0.2928,
+      "y5_high": 0.5504
+    },
+    "Immunology": {
+      "recalls": 264,
+      "manufacturers": 65,
+      "recurred": 52,
+      "y1": 0.0379,
+      "y3": 0.1108,
+      "y5": 0.1563,
+      "y5_low": 0.0942,
+      "y5_high": 0.2183
+    },
+    "Microbiology": {
+      "recalls": 558,
+      "manufacturers": 103,
+      "recurred": 223,
+      "y1": 0.1421,
+      "y3": 0.2656,
+      "y5": 0.3204,
+      "y5_low": 0.2177,
+      "y5_high": 0.4031
+    },
+    "Neurology": {
+      "recalls": 444,
+      "manufacturers": 150,
+      "recurred": 205,
+      "y1": 0.2009,
+      "y3": 0.3176,
+      "y5": 0.4079,
+      "y5_low": 0.3045,
+      "y5_high": 0.5093
+    },
+    "Obstetrics/Gynecology": {
+      "recalls": 208,
+      "manufacturers": 90,
+      "recurred": 57,
+      "y1": 0.0817,
+      "y3": 0.1739,
+      "y5": 0.2248,
+      "y5_low": 0.0827,
+      "y5_high": 0.3409
+    },
+    "Ophthalmic": {
+      "recalls": 313,
+      "manufacturers": 111,
+      "recurred": 114,
+      "y1": 0.0864,
+      "y3": 0.2321,
+      "y5": 0.3024,
+      "y5_low": 0.2122,
+      "y5_high": 0.3679
+    },
+    "Orthopedic": {
+      "recalls": 2191,
+      "manufacturers": 247,
+      "recurred": 1157,
+      "y1": 0.2572,
+      "y3": 0.414,
+      "y5": 0.4811,
+      "y5_low": 0.3666,
+      "y5_high": 0.5677
+    },
+    "Physical Medicine": {
+      "recalls": 344,
+      "manufacturers": 181,
+      "recurred": 84,
+      "y1": 0.0758,
+      "y3": 0.1466,
+      "y5": 0.1884,
+      "y5_low": 0.1116,
+      "y5_high": 0.255
+    },
+    "Radiology": {
+      "recalls": 2679,
+      "manufacturers": 269,
+      "recurred": 1942,
+      "y1": 0.5122,
+      "y3": 0.6489,
+      "y5": 0.7028,
+      "y5_low": 0.5975,
+      "y5_high": 0.7538
+    },
+    "Unknown": {
+      "recalls": 1016,
+      "manufacturers": 352,
+      "recurred": 497,
+      "y1": 0.2365,
+      "y3": 0.3862,
+      "y5": 0.4492,
+      "y5_low": 0.3271,
+      "y5_high": 0.545
+    }
+  },
+  "curves": {
+    "1": [
+      0.0,
+      0.0286,
+      0.052,
+      0.0701,
+      0.0857,
+      0.0964,
+      0.111,
+      0.1219,
+      0.1326,
+      0.1418,
+      0.1523,
+      0.1617,
+      0.1702,
+      0.1781,
+      0.1841,
+      0.19,
+      0.1966,
+      0.2025,
+      0.2086,
+      0.2146,
+      0.2195
+    ],
+    "2": [
+      0.0,
+      0.0698,
+      0.1213,
+      0.1629,
+      0.1984,
+      0.2217,
+      0.244,
+      0.2625,
+      0.2781,
+      0.2949,
+      0.3103,
+      0.3267,
+      0.3412,
+      0.3528,
+      0.3621,
+      0.3708,
+      0.3772,
+      0.3884,
+      0.3961,
+      0.4023,
+      0.4089
+    ],
+    "3-4": [
+      0.0,
+      0.1026,
+      0.1736,
+      0.2301,
+      0.2761,
+      0.31,
+      0.3448,
+      0.3717,
+      0.3931,
+      0.4113,
+      0.4322,
+      0.4465,
+      0.4593,
+      0.4731,
+      0.4875,
+      0.497,
+      0.5093,
+      0.5185,
+      0.5324,
+      0.5376,
+      0.5451
+    ],
+    "5+": [
+      0.0,
+      0.3031,
+      0.4338,
+      0.5113,
+      0.5682,
+      0.6145,
+      0.6492,
+      0.6779,
+      0.6939,
+      0.7122,
+      0.7287,
+      0.7412,
+      0.7507,
+      0.7567,
+      0.7678,
+      0.7743,
+      0.782,
+      0.7874,
+      0.7953,
+      0.8006,
+      0.8053
+    ]
+  },
+  "model": {
+    "Diseño": {
+      "hr": 1.0799,
+      "low": 0.9869,
+      "high": 1.1815
+    },
+    "Etiquetado y empaque": {
+      "hr": 0.9581,
+      "low": 0.8526,
+      "high": 1.0767
+    },
+    "Materiales y componentes": {
+      "hr": 1.0432,
+      "low": 0.9645,
+      "high": 1.1284
+    },
+    "Otra o sin determinar": {
+      "hr": 0.9682,
+      "low": 0.8868,
+      "high": 1.0572
+    },
+    "Software": {
+      "hr": 1.2381,
+      "low": 1.1155,
+      "high": 1.3742
+    },
+    "year": {
+      "hr": 0.946,
+      "low": 0.9342,
+      "high": 0.9579
+    }
+  },
+  "open_by_year": [
+    {
+      "year": 2005,
+      "recalls": 675,
+      "open_share": 0.0015
+    },
+    {
+      "year": 2006,
+      "recalls": 685,
+      "open_share": 0.0
+    },
+    {
+      "year": 2007,
+      "recalls": 790,
+      "open_share": 0.0013
+    },
+    {
+      "year": 2008,
+      "recalls": 977,
+      "open_share": 0.0
+    },
+    {
+      "year": 2009,
+      "recalls": 967,
+      "open_share": 0.0
+    },
+    {
+      "year": 2010,
+      "recalls": 1077,
+      "open_share": 0.0009
+    },
+    {
+      "year": 2011,
+      "recalls": 1185,
+      "open_share": 0.0017
+    },
+    {
+      "year": 2012,
+      "recalls": 1124,
+      "open_share": 0.0053
+    },
+    {
+      "year": 2013,
+      "recalls": 1366,
+      "open_share": 0.0
+    },
+    {
+      "year": 2014,
+      "recalls": 1273,
+      "open_share": 0.0039
+    },
+    {
+      "year": 2015,
+      "recalls": 1254,
+      "open_share": 0.0104
+    },
+    {
+      "year": 2016,
+      "recalls": 1414,
+      "open_share": 0.0127
+    },
+    {
+      "year": 2017,
+      "recalls": 1223,
+      "open_share": 0.0523
+    },
+    {
+      "year": 2018,
+      "recalls": 1222,
+      "open_share": 0.0884
+    },
+    {
+      "year": 2019,
+      "recalls": 1094,
+      "open_share": 0.1435
+    },
+    {
+      "year": 2020,
+      "recalls": 1011,
+      "open_share": 0.1771
+    },
+    {
+      "year": 2021,
+      "recalls": 1023,
+      "open_share": 0.4242
+    },
+    {
+      "year": 2022,
+      "recalls": 1125,
+      "open_share": 0.7724
+    },
+    {
+      "year": 2023,
+      "recalls": 1217,
+      "open_share": 0.9852
+    },
+    {
+      "year": 2024,
+      "recalls": 1431,
+      "open_share": 0.9993
+    },
+    {
+      "year": 2025,
+      "recalls": 1339,
+      "open_share": 0.9978
+    },
+    {
+      "year": 2026,
+      "recalls": 1421,
+      "open_share": 1.0
+    }
+  ]
+}
